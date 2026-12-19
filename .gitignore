@@ -1,0 +1,6 @@
+# prevent Node.js dependencies & private MongoDB info from being shown
+
+node_modules/
+.env
+dist/
+.DS_Store

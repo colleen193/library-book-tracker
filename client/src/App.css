@@ -1,0 +1,64 @@
+
+body {
+    background-color: antiquewhite;
+    font-family: Arial, sans-serif;
+    color: dimgray;
+    margin: 20px;
+}
+
+h1 {
+    color: steelblue;
+    text-align: center;
+}
+
+h2 {
+    color: cadetblue;
+}
+
+/* Setting width of content & putting at center of page */
+#root {
+    max-width: 850px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* Add spacing & green border to name/date input */
+input {
+    padding: 8px;
+    margin-left: 10px;
+    border: 1px solid darkseagreen;
+    border-radius: 5px;
+}
+
+/* Remove default bullet points from list */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Show book in box with blue border */
+li {
+    background-color: cornsilk;
+    border: 2px solid lightsteelblue;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* Add space between book info */
+li p {
+    margin: 8px 0;
+}
+
+/* Style for check in/check out buttons */
+button {
+    background-color: darkseagreen;
+    color: darkslategray;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+
